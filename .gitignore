@@ -1,0 +1,78 @@
+# =========================
+# Build / CMake
+# =========================
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Makefile
+install_manifest.txt
+
+# =========================
+# Ejecutables / binarios
+# =========================
+*.exe
+*.out
+*.app
+*.dll
+*.so
+*.a
+*.o
+*.obj
+*.lib
+*.exp
+
+# =========================
+# Archivos generados por Bison/Flex
+# Ajusta los nombres si usas otros
+# =========================
+parser.tab.c
+parser.tab.h
+parser.output
+lex.yy.c
+parser/parser.tab.c
+parser/parser.tab.h
+parser/parser.output
+parser/lex.yy.c
+
+# =========================
+# Logs / temporales
+# =========================
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# JetBrains / CLion
+# =========================
+.idea/
+
+# =========================
+# Visual Studio
+# =========================
+.vs/
+*.vcxproj.user
+*.sln.docstates
+
+# =========================
+# Windows
+# =========================
+Thumbs.db
+Desktop.ini
+
+# =========================
+# Archivos comprimidos / respaldos
+# =========================
+*.zip
+*.7z
+*.rar
